@@ -38,7 +38,7 @@
           </elementProp>
           <elementProp name="Users" elementType="Argument">
             <stringProp name="Argument.name">Users</stringProp>
-            <stringProp name="Argument.value">${__P(Users,1)}</stringProp>
+            <stringProp name="Argument.value">${__P(Users,5)}</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="RampUp" elementType="Argument">
